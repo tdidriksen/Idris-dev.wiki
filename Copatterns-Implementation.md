@@ -3,7 +3,7 @@ As GitHub does not seem to support milestones on forks, we will proceed with a w
 Here's how I imagine the roadmap for a copatterns implementation:
 
 * Investigate elaborator
-* Write a meaningful function definition using only TT
+* Create a meaningful function definition using existing elaborator constructs
 * Parse copatterns
 * PTerm copatterns
 * Implement elaborated copatterns
